@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>task 2.7</title>
+
+	<style>
+
+		body{
+			margin: 0;
+			padding: 0;
+		}
+
+		*{
+			color:white;
+		}
+
+		.st{
+			background-color: blueviolet;
+			width: 120px;
+			height: 80px;
+		}
+
+		.rl1{
+			position: relative;
+			background-color: red;
+			width: 120px;
+			height: 80px;
+		}
+
+		.rl2{
+			position: relative;
+			background-color: bisque;
+			width: 120px;
+			height: 80px;
+			left: 50px;
+			top: -20px;
+		}
+
+		.rl3{
+			position: relative;
+			background-color: indigo;
+			margin-top: 10px;
+			width: 300px;
+			height: 300px;
+		}
+
+		.ab{
+			position: absolute;
+			background-color: violet;
+			width: 200px;
+			height: 150px;
+			right: 0;
+			bottom: 70px;
+		}
+
+		.fx{
+			position: fixed;
+			background-color: green;
+			width: 80px;
+			height: 80px;
+			bottom: 0;
+			right: 0;
+		}
+	</style>
+
+</head>
+
+<body>
+
+	<div class="st">It`s a static div!</div>
+
+	<div class="rl1">It`s a relative div!</div>
+
+	<div class="rl2">It`s a relative div!</div>
+
+	<div class="rl3">It`s a relative div!
+			<div class="ab">It`s an absolute div with relative parent!</div>
+	</div>
+
+	<div class="fx">It`s a fixed div!</div>
+
+	
+
+</body>
+</html>
